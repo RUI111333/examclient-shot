@@ -1,5 +1,9 @@
 # ExamClient 渲染层截图（QtWebEngine / CDP）
 
+> **简介**：ExamClient（QtWebEngine 全屏客户端）的渲染层截图与热键小工具 ——
+> `WDA_EXCLUDEFROMCAPTURE` 防截图开启时用 CDP `Page.captureScreenshot` 截图；
+> Ctrl+Alt+F9 截图，Ctrl+Alt+V 把剪贴板文字键入；附带 Windows-MCP 适配补丁。
+
 ExamClient 是 PyQt6 + Qt 6.11.2 的 QtWebEngine 应用（`C:\Program Files\ExamClient\ExamClient.exe`）。
 
 “渲染层截图”指从 Chromium 渲染器的合成输出取图，而不是向 Windows 要屏幕位图。
